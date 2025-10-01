@@ -37,8 +37,7 @@ As part of the hackathon, our team developed a **Sales Dashboard** using the **S
 ---
 
 ## 🔧 Tools & Technologies  
-- Google Sheets  
-- Microsoft Excel  
+- Google Sheets    
 - Pivot Tables & Dashboards
 - Power BI
 
