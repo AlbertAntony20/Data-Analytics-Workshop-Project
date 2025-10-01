@@ -10,7 +10,7 @@ This repository showcases my participation in the RU Skilled Data Analytics Work
   - **Google Sheets** for quick analysis, Pivot Tables & Dashboards
   - **Power BI** for Data Visualization (Dashboard)
 - Explored **data cleaning, preprocessing, and EDA** on real datasets  
-- Built mini-projects on **Statewise Census Data** and **Superstore Dataset**  
+- Built mini-projects on **Statewise Census Data that we took from Wikipedia** and **Superstore Dataset**  
 
 ---
 
