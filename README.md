@@ -8,8 +8,8 @@ This repository showcases my participation in the RU Skilled Data Analytics Work
 - Learned **Data Analytics fundamentals** and real-world applications  
 - Hands-on practice with:  
   - **Google Sheets** for quick analysis  
-  - **Excel** for Pivot Tables & Dashboards  
-  - **Python (Pandas, NumPy, Matplotlib, Seaborn)** for data analysis & visualization  
+  - **Excel** for Pivot Tables & Dashboards
+  - **PowerBI** for Data Visualization (Dashboard)
 - Explored **data cleaning, preprocessing, and EDA** on real datasets  
 - Built mini-projects on **Statewise Census Data** and **Superstore Dataset**  
 
