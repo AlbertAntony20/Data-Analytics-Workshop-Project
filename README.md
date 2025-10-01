@@ -9,7 +9,7 @@ This repository showcases my participation in the RU Skilled Data Analytics Work
 - Hands-on practice with:  
   - **Google Sheets** for quick analysis  
   - **Excel** for Pivot Tables & Dashboards
-  - **PowerBI** for Data Visualization (Dashboard)
+  - **Power BI** for Data Visualization (Dashboard)
 - Explored **data cleaning, preprocessing, and EDA** on real datasets  
 - Built mini-projects on **Statewise Census Data** and **Superstore Dataset**  
 
@@ -39,8 +39,8 @@ As part of the hackathon, our team developed a **Sales Dashboard** using the **S
 ## 🔧 Tools & Technologies  
 - Google Sheets  
 - Microsoft Excel  
-- Python (Pandas, NumPy, Matplotlib, Seaborn)  
-- Pivot Tables & Dashboards  
+- Pivot Tables & Dashboards
+- Power BI
 
 ---
 
