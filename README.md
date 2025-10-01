@@ -7,8 +7,7 @@ This repository showcases my participation in the RU Skilled Data Analytics Work
 ## 🚀 Workshop Highlights  
 - Learned **Data Analytics fundamentals** and real-world applications  
 - Hands-on practice with:  
-  - **Google Sheets** for quick analysis  
-  - **Excel** for Pivot Tables & Dashboards
+  - **Google Sheets** for quick analysis, Pivot Tables & Dashboards
   - **Power BI** for Data Visualization (Dashboard)
 - Explored **data cleaning, preprocessing, and EDA** on real datasets  
 - Built mini-projects on **Statewise Census Data** and **Superstore Dataset**  
